@@ -1,4 +1,4 @@
-# Experiment 2: Traffic Light Control System Using Raspberry Pi 4
+# Experiment ___: Traffic Light Control System Using Raspberry Pi 4
 ## Name:
 ## Reg No:
 # Aim
